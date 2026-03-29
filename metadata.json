@@ -1,0 +1,5 @@
+{
+  "name": "AI Quiz Generator from Images",
+  "description": "Automatically generate structured multiple-choice exams from images using AI OCR.",
+  "requestFramePermissions": []
+}
